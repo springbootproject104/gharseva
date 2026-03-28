@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/gharseva/static/css/main.dc4d6ff2.css",
+    "main.js": "/gharseva/static/js/main.65036e3d.js",
+    "static/js/453.d2e09cb2.chunk.js": "/gharseva/static/js/453.d2e09cb2.chunk.js",
+    "static/media/cook.jpg": "/gharseva/static/media/cook.0199ce41cd7dbe516c78.jpg",
+    "static/media/lg1.avif": "/gharseva/static/media/lg1.bb0adfa389f1f1ac01d3.avif",
+    "index.html": "/gharseva/index.html",
+    "main.dc4d6ff2.css.map": "/gharseva/static/css/main.dc4d6ff2.css.map",
+    "main.65036e3d.js.map": "/gharseva/static/js/main.65036e3d.js.map",
+    "453.d2e09cb2.chunk.js.map": "/gharseva/static/js/453.d2e09cb2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dc4d6ff2.css",
+    "static/js/main.65036e3d.js"
+  ]
+}
